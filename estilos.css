@@ -138,3 +138,15 @@ footer a { color: var(--suave); }
 .ventajas li { margin-bottom: 4px; }
 .botones.izq { justify-content: flex-start; }
 @media (max-width: 820px) { .receptor { grid-template-columns: 1fr; gap: 24px; } }
+
+/* Conexiones a TV (dispositivos.html) */
+.intro-doc { color: var(--suave); margin-bottom: 24px; }
+details.conexion summary { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+details.conexion summary::after { margin-left: auto; }
+details.conexion .nombre { font-size: 17px; }
+.estado { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
+.estado.ok { background: var(--acento-bg); color: var(--azul); }
+.estado.no { background: rgba(229, 57, 53, .12); color: #E53935; }
+details.conexion h3 { font-size: 15px; color: var(--azul); margin: 16px 0 6px; }
+details.conexion ol, details.conexion ul { margin: 0; padding-left: 22px; }
+details.conexion li { margin-bottom: 6px; }

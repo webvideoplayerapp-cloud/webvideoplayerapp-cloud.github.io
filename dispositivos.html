@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conexiones a TV</title>
+  <meta name="description" content="Cómo enviar videos a tu TV con Web Video Player: Chromecast, Android TV, Fire TV, Roku, LG, Samsung, Xbox, PlayStation, DLNA y Miracast, con sus limitaciones.">
+  <link rel="icon" href="img/icono.svg?v=2" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css?v=4">
+</head>
+<body>
+  <header class="barra">
+    <div class="contenedor">
+      <a class="marca" href="index.html"><img src="img/icono.svg?v=2" alt="">Web Video Player</a>
+      <nav class="menu">
+        <a href="index.html" class="opcional2">Inicio</a>
+        <a href="index.html#receptor" class="opcional">Receptor TV</a>
+        <a href="index.html#preguntas">Preguntas</a>
+        <a href="privacidad.html">Privacidad</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="documento">
+    <h1>Conexiones a TV</h1>
+    <p class="intro-doc">La misma información que encuentras en la app en <strong>Menú → Información importante</strong>: cómo usar cada conexión y sus limitaciones. Toca una para verla. Si una no funciona con tu video, prueba con otra o reprodúcelo en el teléfono.</p>
+        <details class="conexion">
+          <summary><span class="nombre">Chromecast (Google Cast)</span><span class="estado ok">Disponible</span></summary>
+          <p>Envía el video a un Chromecast o a una TV con Chromecast integrado. Sirve para enlaces de internet y para tus archivos del dispositivo.</p>
+          <h3>Cómo usarlo</h3>
+          <ol><li>Conecta el Chromecast o la TV a la misma Wi‑Fi que el dispositivo.</li><li>Toca un video detectado, o en el reproductor el botón de enviar (arriba a la derecha).</li><li>Elige Enviar a TV → Chromecast.</li><li>Elige tu TV o Chromecast de la lista. El video empieza en la TV.</li><li>Para regresar al dispositivo, toca Cast y desconecta.</li></ol>
+          <h3>Limitaciones</h3>
+          <ul><li>Subtítulos: elige uno en Enviar a TV → Subtítulos (archivo del dispositivo o búsqueda en OpenSubtitles) y se muestra en la TV junto con el video.</li><li>Control completo desde el dispositivo: barra de tiempo, ±10 s, pausa, volumen, subtítulos y siguiente de la cola. Si sales, vuelve a abrirlo con el ícono de Chromecast del reproductor.</li><li>El dispositivo y el Chromecast deben estar en la misma red Wi‑Fi.</li><li>Los archivos del dispositivo se envían desde el dispositivo por la Wi‑Fi. El dispositivo debe seguir conectado y con la app abierta mientras se ve el video.</li><li>Videos de páginas protegidas (Referer o cookies): pasan por el dispositivo, que agrega esos datos. Mientras se ven, el dispositivo debe seguir en la misma Wi‑Fi con la app abierta.</li><li>No reproduce contenido protegido con DRM, como algunas plataformas de pago.</li><li>Si el formato o el códec del video no es compatible con Chromecast, la TV no lo mostrará.</li></ul>
+        </details>
+        <details class="conexion">
+          <summary><span class="nombre">TV DLNA</span><span class="estado ok">Disponible</span></summary>
+          <p>Busca televisores y bocinas DLNA en tu red Wi‑Fi y les manda el video para que lo reproduzcan ellos mismos. Sirve para enlaces de internet y para tus archivos del dispositivo.</p>
+          <h3>Cómo usarlo</h3>
+          <ol><li>Enciende la TV y conéctala a la misma Wi‑Fi que el dispositivo.</li><li>En la TV, activa DLNA o UPnP. El nombre cambia según la marca, por ejemplo Compartir, Smart Share o Screen Share.</li><li>Toca un video detectado, o en el reproductor el botón de enviar (arriba a la derecha).</li><li>Elige Enviar a TV → TV DLNA.</li><li>Elige tu TV de la lista. El video empieza en la TV.</li><li>Para pausar o adelantar, usa el control de la TV.</li></ol>
+          <h3>Limitaciones</h3>
+          <ul><li>Subtítulos: esta conexión no los recibe. Para verlos usa Chromecast, Fire TV / Android TV, Samsung o PlayStation / navegador.</li><li>El dispositivo y la TV deben estar en la misma red Wi‑Fi, y la TV debe estar encendida.</li><li>Los archivos del dispositivo se envían desde el dispositivo por la Wi‑Fi. El dispositivo debe seguir conectado y con la app abierta mientras se ve el video.</li><li>Desde la app solo se inicia la reproducción. Pausar, adelantar y el volumen se controlan con el control de la TV.</li><li>Algunas TV no reproducen bien las listas HLS (.m3u8).</li><li>Videos de páginas protegidas (Referer o cookies): pasan por el dispositivo, que agrega esos datos. Mientras se ven, el dispositivo debe seguir en la misma Wi‑Fi con la app abierta.</li><li>Si la TV no aparece, revisa que tenga DLNA o UPnP activado. La compatibilidad cambia según la marca y el modelo.</li></ul>
+        </details>
+        <details class="conexion">
+          <summary><span class="nombre">Fire TV / Android TV (receptor Web Video Player TV)</span><span class="estado ok">Disponible</span></summary>
+          <p>Envía el video a un Fire TV o a cualquier Android TV (Google TV, TV Box, Sony, TCL…) con la app receptora Web Video Player TV. Es la conexión más completa: manda los datos de la página, así abren también los videos protegidos.</p>
+          <h3>Cómo usarlo</h3>
+          <ol><li>Instala Web Video Player TV en la TV desde Google Play (en Android TV y Google TV, búscala con el control remoto).</li><li>Abre Web Video Player TV una vez en la TV. Verás &quot;Listo para recibir videos&quot; con el nombre y la IP de la TV.</li><li>En el dispositivo, toca un video detectado o el botón de enviar del reproductor.</li><li>Elige Enviar a TV → Fire TV / Android TV. La TV aparece sola en unos segundos.</li><li>Si no aparece, escribe la IP que muestra la TV y toca Enviar.</li><li>En el dispositivo queda un control remoto: barra de tiempo, −10 s, pausa, +10 s y detener.</li><li>En la TV también puedes usar su control: botón central, reproducir/pausa, adelantar y atrás para salir.</li></ol>
+          <h3>Limitaciones</h3>
+          <ul><li>Subtítulos: elige uno en Enviar a TV → Subtítulos (archivo del dispositivo o búsqueda en OpenSubtitles) y se muestra en la TV junto con el video.</li><li>Cola: al terminar un video, el control del dispositivo manda solo el siguiente de la cola.</li><li>Necesita la app gratuita Web Video Player TV instalada en la TV. Es la misma app para Android TV, Google TV y Fire TV.</li><li>El dispositivo y la TV deben estar en la misma red Wi‑Fi.</li><li>La app receptora escucha siempre en la TV (puerto 8765), aunque estés en el inicio o en otra app.</li><li>También envía tus archivos del dispositivo: pasan por la Wi‑Fi desde el dispositivo, que debe seguir con la app abierta.</li><li>No reproduce contenido protegido con DRM.</li></ul>
+        </details>
+        <details class="conexion">
+          <summary><span class="nombre">Roku</span><span class="estado ok">Disponible</span></summary>
+          <p>Envía el video a un Roku TV, Roku Stick o Roku Express sin instalar nada: se abre en el canal Play on Roku que trae el sistema.</p>
+          <h3>Cómo usarlo</h3>
+          <ol><li>Enciende el Roku y conéctalo a la misma Wi‑Fi que el dispositivo.</li><li>Toca un video detectado, o en el reproductor el botón de enviar (arriba a la derecha).</li><li>Elige Enviar a TV → Roku. Tu Roku aparece solo en unos segundos.</li><li>Si no aparece, escribe su IP. En el Roku está en Configuración → Red → Acerca de.</li><li>En el dispositivo queda un control remoto: pausa, retroceder, adelantar, repetir los últimos segundos y detener.</li></ol>
+          <h3>Limitaciones</h3>
+          <ul><li>Subtítulos: esta conexión no los recibe. Para verlos usa Chromecast, Fire TV / Android TV, Samsung o PlayStation / navegador.</li><li>El dispositivo y el Roku deben estar en la misma red Wi‑Fi.</li><li>Videos de páginas protegidas (Referer o cookies): pasan por el dispositivo, que agrega esos datos. Mientras se ven, el dispositivo debe seguir en la misma Wi‑Fi con la app abierta.</li><li>Roku no permite saltar a un minuto exacto: la barra solo muestra el avance. Adelantar y retroceder funcionan como en su control.</li><li>Solo funcionan enlaces de internet (mp4, HLS .m3u8, DASH, mkv).</li><li>No reproduce contenido protegido con DRM.</li></ul>
+        </details>
+        <details class="conexion">
+          <summary><span class="nombre">LG webOS</span><span class="estado ok">Disponible</span></summary>
+          <p>Envía el video a una Smart TV LG (webOS, 2014 en adelante) sin instalar nada: se abre en el reproductor propio de la TV y lo controlas desde el dispositivo.</p>
+          <h3>Cómo usarlo</h3>
+          <ol><li>Enciende la TV LG y conéctala a la misma Wi‑Fi que el dispositivo.</li><li>Toca un video detectado, o en el reproductor el botón de enviar (arriba a la derecha).</li><li>Elige Enviar a TV → LG webOS. Tu TV aparece sola en unos segundos.</li><li>Si no aparece, escribe su IP. En la TV está en Configuración → Red → Estado de la red.</li><li>La primera vez, acepta el aviso que sale en la TV con su control.</li><li>En el dispositivo queda un control remoto: pausa, retroceder, adelantar, detener y volumen.</li></ol>
+          <h3>Limitaciones</h3>
+          <ul><li>Subtítulos: esta conexión no los recibe. Para verlos usa Chromecast, Fire TV / Android TV, Samsung o PlayStation / navegador.</li><li>El dispositivo y la TV deben estar en la misma red Wi‑Fi, y la TV encendida.</li><li>La primera vez la TV muestra un aviso para aceptar la conexión. Después se recuerda.</li><li>Videos de páginas protegidas (Referer o cookies): pasan por el dispositivo, que agrega esos datos. Mientras se ven, el dispositivo debe seguir en la misma Wi‑Fi con la app abierta.</li><li>Adelantar y retroceder funcionan en modo rápido, como en el control de la TV; no salta a un minuto exacto.</li><li>Algunos modelos no abren listas HLS (.m3u8) en su reproductor.</li></ul>
+        </details>
+        <details class="conexion">
+          <summary><span class="nombre">Samsung (Tizen)</span><span class="estado ok">Disponible</span></summary>
+          <p>Envía el video a una Smart TV Samsung (Tizen, 2016 en adelante) sin instalar nada: la TV abre su navegador con un reproductor que le sirve el dispositivo.</p>
+          <h3>Cómo usarlo</h3>
+          <ol><li>Enciende la TV Samsung y conéctala a la misma Wi‑Fi que el dispositivo.</li><li>Toca un video detectado, o en el reproductor el botón de enviar (arriba a la derecha).</li><li>Elige Enviar a TV → Samsung. Tu TV aparece sola en unos segundos.</li><li>Si no aparece, escribe su IP. En la TV está en Configuración → General → Red → Estado de red.</li><li>La primera vez, elige Permitir en el aviso de la TV.</li><li>En el dispositivo queda un control remoto: pausa, −10 s, +10 s, detener y volumen. También sirven OK y las flechas del control de la TV.</li></ol>
+          <h3>Limitaciones</h3>
+          <ul><li>Subtítulos: elige uno en Enviar a TV → Subtítulos (archivo del dispositivo o búsqueda en OpenSubtitles) y se muestra en la TV junto con el video.</li><li>El dispositivo y la TV deben estar en la misma red Wi‑Fi. El dispositivo debe seguir con la app abierta mientras se ve el video.</li><li>La primera vez la TV pide Permitir la conexión. Después se recuerda.</li><li>Videos de páginas protegidas (Referer o cookies): pasan por el dispositivo, que agrega esos datos. Mientras se ven, el dispositivo debe seguir en la misma Wi‑Fi con la app abierta.</li><li>La calidad y los formatos dependen del navegador de la TV. Las listas HLS (.m3u8) se reproducen con ayuda de hls.js (la TV necesita internet).</li><li>Detener cierra el reproductor regresando en el navegador de la TV.</li></ul>
+        </details>
+        <details class="conexion">
+          <summary><span class="nombre">Xbox (One y Series)</span><span class="estado ok">Disponible</span></summary>
+          <p>La Xbox recibe videos por DLNA, como una TV: el video se reproduce en la app Reproductor multimedia de la consola.</p>
+          <h3>Cómo usarlo</h3>
+          <ol><li>En la Xbox instala desde la Tienda la app Reproductor multimedia y ábrela.</li><li>Toca un video detectado, o en el reproductor el botón de enviar (arriba a la derecha).</li><li>Elige Enviar a TV → Xbox. Se abre la búsqueda DLNA.</li><li>Elige tu Xbox de la lista. El video empieza en la consola.</li></ol>
+          <h3>Limitaciones</h3>
+          <ul><li>Subtítulos: esta conexión no los recibe. Para verlos usa Chromecast, Fire TV / Android TV, Samsung o PlayStation / navegador.</li><li>Necesita la app Reproductor multimedia (Media Player) instalada y abierta en la Xbox.</li><li>El dispositivo y la Xbox deben estar en la misma red Wi‑Fi.</li><li>Como todo DLNA: pausar y adelantar se hacen con el control de la Xbox, y algunas listas HLS (.m3u8) no abren.</li><li>Videos de páginas protegidas (Referer o cookies): pasan por el dispositivo, que agrega esos datos. Mientras se ven, el dispositivo debe seguir en la misma Wi‑Fi con la app abierta.</li><li>Otra opción: abrir Microsoft Edge en la Xbox y usar PlayStation / navegador.</li></ul>
+        </details>
+        <details class="conexion">
+          <summary><span class="nombre">PlayStation / navegador</span><span class="estado ok">Disponible</span></summary>
+          <p>Para PS4 y cualquier equipo con navegador (Xbox con Edge, TV viejas, computadoras): la consola abre una página que sirve el dispositivo y ahí se reproduce lo que envías.</p>
+          <h3>Cómo usarlo</h3>
+          <ol><li>Toca un video detectado, o en el reproductor el botón de enviar (arriba a la derecha).</li><li>Elige Enviar a TV → PlayStation / navegador. El dispositivo muestra una dirección, por ejemplo 192.168.1.10:8090.</li><li>En la PS4 abre Biblioteca → Explorador de Internet (en Xbox, Microsoft Edge) y escribe esa dirección.</li><li>Cuando la página diga Listo para recibir videos, toca Enviar en el dispositivo.</li><li>Desde el dispositivo: barra de tiempo, −10 s, pausa, +10 s y detener. En la consola: X/OK pausa y las flechas mueven 10 s.</li><li>Deja la página abierta: los siguientes videos llegan solos.</li></ol>
+          <h3>Limitaciones</h3>
+          <ul><li>Subtítulos: elige uno en Enviar a TV → Subtítulos (archivo del dispositivo o búsqueda en OpenSubtitles) y se muestra en la TV junto con el video.</li><li>Cola: al terminar un video, el control del dispositivo manda solo el siguiente de la cola.</li><li>El dispositivo y la consola deben estar en la misma red Wi‑Fi, y la app abierta en el dispositivo.</li><li>PS5 no trae un navegador donde se pueda escribir una dirección, así que no funciona.</li><li>Lo que se puede reproducir depende del navegador de la consola. El de PS4 es antiguo: algunos videos o listas HLS pueden no abrir.</li><li>Videos de páginas protegidas (Referer o cookies): pasan por el dispositivo, que agrega esos datos. Mientras se ven, el dispositivo debe seguir en la misma Wi‑Fi con la app abierta.</li></ul>
+        </details>
+        <details class="conexion">
+          <summary><span class="nombre">Miracast (pantalla inalámbrica)</span><span class="estado ok">Disponible</span></summary>
+          <p>Duplica la pantalla del dispositivo en la TV. El video se reproduce en el dispositivo y se ve también en la TV.</p>
+          <h3>Cómo usarlo</h3>
+          <ol><li>En la TV, activa Miracast. Puede llamarse Duplicar pantalla, Screen Mirroring o Pantalla inalámbrica.</li><li>En la app, toca un video detectado o el botón de enviar del reproductor.</li><li>Elige Enviar a TV → Miracast. Se abre la pantalla de Cast del dispositivo.</li><li>Elige tu TV de la lista y acepta en la TV si te pide confirmación.</li><li>Para terminar, desconecta desde la pantalla de Cast del dispositivo.</li></ol>
+          <h3>Limitaciones</h3>
+          <ul><li>La app no lo inicia sola: se abre la pantalla de Cast del dispositivo y tú eliges la TV.</li><li>Necesita que el dispositivo y la TV soporten Miracast. Muchas TV lo tienen con otro nombre, como Duplicar pantalla o Screen Mirroring.</li><li>La imagen pasa por el dispositivo, así que puede verse con retraso o con menos calidad.</li></ul>
+        </details>
+        <details class="conexion">
+          <summary><span class="nombre">AirPlay</span><span class="estado no">No disponible en esta app</span></summary>
+          <p>Protocolo de Apple para enviar video a Apple TV.</p>
+          <h3>Cómo usarlo</h3>
+          <ol><li>Esta función no está disponible en la app.</li><li>Como alternativa, usa Chromecast, DLNA o Miracast según tu TV.</li></ol>
+          <h3>Limitaciones</h3>
+          <ul><li>Apple no ofrece un SDK oficial para enviar desde Android, así que no está disponible en esta app.</li><li>Para enviar a un Apple TV desde este dispositivo, prueba con Chromecast o DLNA si el equipo los soporta.</li></ul>
+        </details>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <span>© 2026 Web Video Player</span>
+      <span>Contacto: <a href="mailto:webvideoplayerapp@gmail.com">webvideoplayerapp@gmail.com</a></span>
+      <div class="enlaces">
+        <a href="privacidad.html">Política de privacidad</a>
+        <a href="terminos.html">Términos de uso</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
