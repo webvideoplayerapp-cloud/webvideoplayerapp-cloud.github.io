@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 12 76 76" width="512" height="512">
   <rect width="108" height="108" fill="#1E88E5"/>
   <rect width="108" height="33" fill="#0D47A1"/>
   <path fill="#fff" d="M31,24h4v4h-4z M38,24h4v4h-4z M45,24h4v4h-4z"/>
   <g transform="translate(0,2.3)" fill="none" stroke="#fff">
-    <path stroke-width="1.2" d="M24.6,45.8h26.8v26.8h-26.8z"/>
-    <path stroke-width="1.2" d="M56.6,45.8h26.8v26.8h-26.8z"/>
-    <path stroke-width="1.4" d="M60.4,57.2A11.2,11.2 0 0 1 71.6,68.4"/>
-    <path stroke-width="1.4" d="M60.4,62.8A5.6,5.6 0 0 1 66,68.4"/>
+    <path stroke-width="1.8" d="M24.6,45.8h26.8v26.8h-26.8z"/>
+    <path stroke-width="1.8" d="M56.6,45.8h26.8v26.8h-26.8z"/>
+    <path stroke-width="2.1" d="M60.4,57.2A11.2,11.2 0 0 1 71.6,68.4"/>
+    <path stroke-width="2.1" d="M60.4,62.8A5.6,5.6 0 0 1 66,68.4"/>
     <g fill="#fff" stroke="none">
       <path d="M26.4,48h2.4v2h-2.4z M29.6,48h2.4v2h-2.4z M32.8,48h2.4v2h-2.4z M36,48h2.4v2h-2.4z M39.2,48h2.4v2h-2.4z M42.4,48h2.4v2h-2.4z M45.6,48h2.4v2h-2.4z M48.8,48h2.4v2h-2.4z M26.4,67.6h2.4v2h-2.4z M29.6,67.6h2.4v2h-2.4z M32.8,67.6h2.4v2h-2.4z M36,67.6h2.4v2h-2.4z M39.2,67.6h2.4v2h-2.4z M42.4,67.6h2.4v2h-2.4z M45.6,67.6h2.4v2h-2.4z M48.8,67.6h2.4v2h-2.4z"/>
       <path d="M34,54L34,64.4L42.8,59.2Z"/>

@@ -47,7 +47,7 @@ a:hover { text-decoration: underline; }
 .barra .contenedor { display: flex; align-items: center; gap: 16px; height: 64px; }
 .marca { white-space: nowrap; display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--texto); font-size: 17px; }
 .marca:hover { text-decoration: none; }
-.marca img { width: 34px; height: 34px; border-radius: 9px; }
+.marca img { width: 40px; height: 40px; border-radius: 10px; }
 .menu { margin-left: auto; display: flex; gap: 22px; font-size: 15px; }
 .menu a { color: var(--suave); }
 .menu a:hover { color: var(--texto); text-decoration: none; }
